@@ -1,0 +1,16 @@
+CLUSTAL 2.1 multiple sequence alignment
+
+
+mouse_insulin          MALWMRFLPLLALLFLWESHPTQAFVKQHLCGSHLVEALYLVCGERGFFYTPMSRREVED
+rat_insulin            MALWMRFLPLLALLVLWEPKPAQAFVKQHLCGPHLVEALYLVCGERGFFYTPKSRREVED
+human_insulin          MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+chicken_insulin        MALWIRSLPLLALLVFSGPGTSYAAANQHLCGSHLVEALYLVCGERGFFYSPKARRDVEQ
+zebrafish_insulin      MAVWLQAGALLVLLVVS-SVSTNPGTPQHLCGSHLVDALYLVCGPTGFFYNPK--RDVEP
+                       **:*::  .**.** .  . .: . . *****.***:*******  ****.*   *:.* 
+
+mouse_insulin          PQ-VAQLELGGGPGAGDLQ--------------------------------
+rat_insulin            PQ-VPQLELGGGPEAGDLQ--------------------------------
+human_insulin          LQ-VGQVELGGGPGAGSLQ--------------------------------
+chicken_insulin        PL-VSS-PLRGEAGVLPFQQEEYEKVKR--GIVEQCCHNTCSLYQLENYCN
+zebrafish_insulin      LLGFLPPKSAQETEVADFAFKDHAELIRKRGIVEQCCHKPCSIFELQNYCN
+                          .        . .  :                                 

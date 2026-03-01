@@ -1,0 +1,33 @@
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.Zone.Identifier
+Thumbs.db
+
+# Large files (optional - uncomment if needed)
+# results/predictions/*.gff
+# results/tree/*.pdf
+
+# Keep these directories but ignore large intermediate files
+# results/**/*.txt

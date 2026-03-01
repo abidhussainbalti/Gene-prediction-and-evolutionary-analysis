@@ -1,0 +1,10 @@
+(
+human_insulin:0.08974,
+(
+mouse_insulin:0.05769,
+rat_insulin:0.04487)
+:0.04487,
+(
+chicken_insulin:0.16513,
+zebrafish_insulin:0.34889)
+:0.17248);
